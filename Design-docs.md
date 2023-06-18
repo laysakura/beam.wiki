@@ -1,5 +1,7 @@
 We list design docs for Rust SDK here.
 
+If you would like to add one but unfamiliar with writing design docs, check some from <https://cwiki.apache.org/confluence/display/BEAM/Design+Documents> first.
+
 ## Ready for Review
 
 ## WIP
