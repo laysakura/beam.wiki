@@ -7,6 +7,8 @@
 5. https://github.com/laysakura/beam/issues/46
 6. https://github.com/laysakura/beam/issues/47
 7. Other APIs (Runner API, Job API, Artifact API, ...)
+8. https://github.com/laysakura/beam/issues/48
+9. https://github.com/laysakura/beam/issues/49
 
 We need further breakdown, absolutely.
 
@@ -21,4 +23,6 @@ We need further breakdown, absolutely.
 
 5
 6
+8
+9
 ```
