@@ -4,7 +4,7 @@ If you would like to add one but unfamiliar with writing design docs, check some
 
 ## Ready for Review
 
-- [Towards cross platform graph serialization in Rust](https://docs.google.com/document/d/1gC2WTIvyUauv5Oe1S2ZFE80HUAm-05TA0OgSpZTcDNk/edit)
+- [Toward cross platform graph serialization in Rust](https://docs.google.com/document/d/1gC2WTIvyUauv5Oe1S2ZFE80HUAm-05TA0OgSpZTcDNk/edit)
 
 ## WIP
 
